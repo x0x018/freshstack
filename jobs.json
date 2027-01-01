@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at_ist": "01 Jan 2027, 11:53 AM IST",
+    "updated_at_ist": "01 Jan 2027, 07:49 PM IST",
     "schedule_note": "Updated 2 times daily at 11:00 AM and 7:00 PM IST.",
-    "total_jobs": 1359
+    "total_jobs": 1379
   },
   "jobs": [
     {
@@ -18,6 +18,279 @@
         "React"
       ],
       "url": "https://www.naukri.com/job-listings-software-engineer-hackathon-naineet-tech-india-0-to-5-years-010127004529"
+    },
+    {
+      "title": "Aws Devops Engineer-5-9 years",
+      "company": "Infosys",
+      "location": "Bengaluru, Hyderabad, Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-aws-devops-engineer-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226022059"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Optum India",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507801058"
+    },
+    {
+      "title": "Java Aws Developer",
+      "company": "Infosys",
+      "location": "Pune, Kolkata, Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-aws-developer-infosys-kolkata-pune-chennai-6-to-11-years-251126030358"
+    },
+    {
+      "title": "Point of Sales System",
+      "company": "Infosys",
+      "location": "Mumbai (All Areas), Chennai, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-point-of-sales-system-infosys-chennai-bengaluru-mumbai-all-areas-8-to-13-years-251126030249"
+    },
+    {
+      "title": "PoS (Point of Sale)",
+      "company": "Infosys",
+      "location": "Mumbai (All Areas), Pune, Delhi / NCR",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-pos-point-of-sale-infosys-pune-delhi-ncr-mumbai-all-areas-8-to-13-years-251126030925"
+    },
+    {
+      "title": "Devops Engineer",
+      "company": "Infosys",
+      "location": "Chennai, Hyderabad, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "DevOps & Cloud",
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-devops-engineer-infosys-hyderabad-chennai-bengaluru-5-to-10-years-141226021487"
+    },
+    {
+      "title": "GenAI RAG Engineer",
+      "company": "Infosys",
+      "location": "Delhi / NCR, Pune, Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-genai-rag-engineer-infosys-pune-delhi-ncr-mumbai-all-areas-6-to-11-years-101226022976"
+    },
+    {
+      "title": "Gen AI",
+      "company": "Infosys",
+      "location": "Bengaluru, Hyderabad, Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-gen-ai-infosys-hyderabad-bengaluru-mumbai-all-areas-5-to-9-years-290826009129"
+    },
+    {
+      "title": "Gen AI",
+      "company": "Infosys",
+      "location": "Bengaluru, Chennai, Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-gen-ai-infosys-chennai-bengaluru-mumbai-all-areas-2-to-5-years-290826009069"
+    },
+    {
+      "title": "Generative AI Engineer",
+      "company": "Infosys",
+      "location": "Delhi / NCR, Chennai, Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-generative-ai-engineer-infosys-chennai-delhi-ncr-mumbai-all-areas-5-to-10-years-041226028071"
+    },
+    {
+      "title": "Generative AI Engineer",
+      "company": "Infosys",
+      "location": "Delhi / NCR, Chennai, Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-generative-ai-engineer-infosys-chennai-delhi-ncr-mumbai-all-areas-5-to-10-years-131226004819"
+    },
+    {
+      "title": "Lead II - Software Engineering(Senior Angular Developer (V -21))",
+      "company": "UST",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498751930"
+    },
+    {
+      "title": "Senior Analyst",
+      "company": "eClerx",
+      "location": "Mumbai, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4372254416"
+    },
+    {
+      "title": "Software Developer",
+      "company": "TÜV SÜD",
+      "location": "Mumbai Metropolitan Region",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4465986013"
+    },
+    {
+      "title": "Infrastructure Engineer II – Hosting",
+      "company": "General Mills",
+      "location": "Mumbai Metropolitan Region",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499707525"
+    },
+    {
+      "title": "Engineer, CreditTechnology (Full Stack)",
+      "company": "Ares Management",
+      "location": "Mumbai Metropolitan Region",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Full Stack",
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498786028"
+    },
+    {
+      "title": "Senior AI Platform Engineer",
+      "company": "Teradata",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Backend",
+        "DevOps & Cloud",
+        "Data & AI",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4483623663"
+    },
+    {
+      "title": "Senior Software Engineer - Infrastructure/Backend",
+      "company": "SEI",
+      "location": "Greater Hyderabad Area",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4431679040"
+    },
+    {
+      "title": "Technical Architect – Application Design & AI Engineering",
+      "company": "Nextpower",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Backend",
+        "Data & AI",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4475476051"
+    },
+    {
+      "title": "IND Lead Software Engineer",
+      "company": "The Hartford India",
+      "location": "Greater Hyderabad Area",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4400817632"
+    },
+    {
+      "title": "Site Reliability Engineer (SRE)",
+      "company": "Motive",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4484907684"
     },
     {
       "title": "Python Fullstack Developer- PAN INDIA (0-2 Years)",
@@ -268,19 +541,6 @@
         "PHP / Laravel"
       ],
       "url": "https://www.naukri.com/job-listings-python-fullstack-developer-infosys-hyderabad-pune-ahmedabad-0-to-2-years-291226024140"
-    },
-    {
-      "title": "Aws Devops Engineer-5-9 years",
-      "company": "Infosys",
-      "location": "Bengaluru, Hyderabad, Chennai",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-31",
-      "tags": [
-        "DevOps & Cloud",
-        "AWS / Docker"
-      ],
-      "url": "https://www.naukri.com/job-listings-aws-devops-engineer-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226022059"
     },
     {
       "title": "Ruby on Rails Developer",
@@ -1086,19 +1346,6 @@
         "Go / Golang"
       ],
       "url": "https://www.linkedin.com/jobs/view/4484056803"
-    },
-    {
-      "title": "Software Engineer",
-      "company": "Optum India",
-      "location": "Hyderabad, Telangana",
-      "is_remote": false,
-      "source": "Linkedin",
-      "date_posted": "2026-12-31",
-      "tags": [
-        "Backend",
-        "Go / Golang"
-      ],
-      "url": "https://www.linkedin.com/jobs/view/4507801058"
     },
     {
       "title": "Senior Software Engineer, Google Cloud Business Platform",
@@ -2231,6 +2478,111 @@
       "url": "https://www.naukri.com/job-listings-global-contract-logistics-it-implementation-centre-lead-india-kuehne-nagel-pvt-ltd-chennai-8-to-13-years-311226501207"
     },
     {
+      "title": "Specialist Software Engineer",
+      "company": "Societe Generale Global Solution Centre",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506832364"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "GE HealthCare",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4484033233"
+    },
+    {
+      "title": "Senior Associate - Dotnet Fullstack Developer",
+      "company": "SS&C Technologies",
+      "location": "Navi Mumbai, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Full Stack",
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4467789073"
+    },
+    {
+      "title": "Microsoft Dynamics 365 CRM",
+      "company": "UST",
+      "location": "Mumbai, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4497960133"
+    },
+    {
+      "title": "Trust Engineer",
+      "company": "Persistent Systems",
+      "location": "Mumbai, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506733639"
+    },
+    {
+      "title": "Trust Engineer",
+      "company": "Persistent Systems",
+      "location": "Mumbai, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506742155"
+    },
+    {
+      "title": "Staff Engineer, Agentic Databases",
+      "company": "Teradata",
+      "location": "Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4484106620"
+    },
+    {
+      "title": "Sr. DevOps Associate, Software Engineering",
+      "company": "Alcon",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4491143873"
+    },
+    {
       "title": "Java Springboot Developer",
       "company": "Infosys",
       "location": "Pune, Kolkata, Bengaluru",
@@ -2534,32 +2886,6 @@
         "QA / Testing"
       ],
       "url": "https://www.naukri.com/job-listings-detailing-engineer-senior-pennar-industries-chennai-2-to-7-years-301226009542"
-    },
-    {
-      "title": "Java Aws Developer",
-      "company": "Infosys",
-      "location": "Pune, Kolkata, Chennai",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-30",
-      "tags": [
-        "Java",
-        "Spring Boot",
-        "AWS / Docker"
-      ],
-      "url": "https://www.naukri.com/job-listings-java-aws-developer-infosys-kolkata-pune-chennai-6-to-11-years-251126030358"
-    },
-    {
-      "title": "Point of Sales System",
-      "company": "Infosys",
-      "location": "Mumbai (All Areas), Chennai, Bengaluru",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-30",
-      "tags": [
-        ".NET / C#"
-      ],
-      "url": "https://www.naukri.com/job-listings-point-of-sales-system-infosys-chennai-bengaluru-mumbai-all-areas-8-to-13-years-251126030249"
     },
     {
       "title": "Automation Test Engineer",
@@ -4682,6 +5008,45 @@
       "url": "https://www.naukri.com/job-listings-pf-mechanical-cement-mill-engineer-sr-engineer-asst-manager-aditya-birla-insulators-chennai-5-to-8-years-301226503972"
     },
     {
+      "title": "Expert DevOps Engineer",
+      "company": "Radware",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4481872495"
+    },
+    {
+      "title": "Technical lead - DevOps",
+      "company": "Thales",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507507272"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Cargill",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505384937"
+    },
+    {
       "title": "Lead/Senior Developer - AWS CDK, TypeScript",
       "company": "Epam Systems",
       "location": "Bengaluru, Hyderabad, Chennai",
@@ -5464,43 +5829,6 @@
       "url": "https://www.linkedin.com/jobs/view/4497116595"
     },
     {
-      "title": "PoS (Point of Sale)",
-      "company": "Infosys",
-      "location": "Mumbai (All Areas), Pune, Delhi / NCR",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        ".NET / C#"
-      ],
-      "url": "https://www.naukri.com/job-listings-pos-point-of-sale-infosys-pune-delhi-ncr-mumbai-all-areas-8-to-13-years-251126030925"
-    },
-    {
-      "title": "Devops Engineer",
-      "company": "Infosys",
-      "location": "Chennai, Hyderabad, Bengaluru",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        "DevOps & Cloud",
-        "QA / Testing"
-      ],
-      "url": "https://www.naukri.com/job-listings-devops-engineer-infosys-hyderabad-chennai-bengaluru-5-to-10-years-141226021487"
-    },
-    {
-      "title": "GenAI RAG Engineer",
-      "company": "Infosys",
-      "location": "Delhi / NCR, Pune, Mumbai (All Areas)",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        "Data & AI"
-      ],
-      "url": "https://www.naukri.com/job-listings-genai-rag-engineer-infosys-pune-delhi-ncr-mumbai-all-areas-6-to-11-years-101226022976"
-    },
-    {
       "title": "Associate Software Engineer",
       "company": "TalentRabbit",
       "location": "Ahmedabad, Gujarat",
@@ -5940,34 +6268,6 @@
         "Django / FastAPI"
       ],
       "url": "https://www.naukri.com/job-listings-fullstack-developer-ai-lancesoft-bengaluru-5-to-8-years-291226018171"
-    },
-    {
-      "title": "Gen AI",
-      "company": "Infosys",
-      "location": "Bengaluru, Hyderabad, Mumbai (All Areas)",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        "Data & AI",
-        "Python",
-        "Django / FastAPI"
-      ],
-      "url": "https://www.naukri.com/job-listings-gen-ai-infosys-hyderabad-bengaluru-mumbai-all-areas-5-to-9-years-290826009129"
-    },
-    {
-      "title": "Gen AI",
-      "company": "Infosys",
-      "location": "Bengaluru, Chennai, Mumbai (All Areas)",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        "Data & AI",
-        "Python",
-        "Django / FastAPI"
-      ],
-      "url": "https://www.naukri.com/job-listings-gen-ai-infosys-chennai-bengaluru-mumbai-all-areas-2-to-5-years-290826009069"
     },
     {
       "title": "Forward Deployed Engineer (FDE)",
@@ -9226,21 +9526,6 @@
         "Angular"
       ],
       "url": "https://www.linkedin.com/jobs/view/4506859850"
-    },
-    {
-      "title": "Specialist Software Engineer",
-      "company": "Societe Generale Global Solution Centre",
-      "location": "Bengaluru, Karnataka",
-      "is_remote": true,
-      "source": "Linkedin",
-      "date_posted": "2026-12-28",
-      "tags": [
-        "Frontend",
-        "JavaScript",
-        "Vue.js",
-        "Angular"
-      ],
-      "url": "https://www.linkedin.com/jobs/view/4506832364"
     },
     {
       "title": "Technical Lead- Fronetend",
@@ -14752,30 +15037,6 @@
         "AWS / Docker"
       ],
       "url": "https://www.naukri.com/job-listings-java-spring-boot-aws-developer-infosys-kolkata-pune-mumbai-all-areas-6-to-11-years-251126030867"
-    },
-    {
-      "title": "Generative AI Engineer",
-      "company": "Infosys",
-      "location": "Delhi / NCR, Chennai, Mumbai (All Areas)",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-22",
-      "tags": [
-        "Data & AI"
-      ],
-      "url": "https://www.naukri.com/job-listings-generative-ai-engineer-infosys-chennai-delhi-ncr-mumbai-all-areas-5-to-10-years-041226028071"
-    },
-    {
-      "title": "Generative AI Engineer",
-      "company": "Infosys",
-      "location": "Delhi / NCR, Chennai, Mumbai (All Areas)",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-22",
-      "tags": [
-        "Data & AI"
-      ],
-      "url": "https://www.naukri.com/job-listings-generative-ai-engineer-infosys-chennai-delhi-ncr-mumbai-all-areas-5-to-10-years-131226004819"
     },
     {
       "title": "Full Stack Developer",
