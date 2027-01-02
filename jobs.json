@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at_ist": "01 Jan 2027, 07:49 PM IST",
+    "updated_at_ist": "02 Jan 2027, 11:39 AM IST",
     "schedule_note": "Updated 2 times daily at 11:00 AM and 7:00 PM IST.",
-    "total_jobs": 1379
+    "total_jobs": 1396
   },
   "jobs": [
     {
@@ -291,6 +291,227 @@
         "AWS / Docker"
       ],
       "url": "https://www.linkedin.com/jobs/view/4484907684"
+    },
+    {
+      "title": "Senior Delivery AI Software Engineer",
+      "company": "BCG X",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4470326632"
+    },
+    {
+      "title": "Technical Lead- ROR/Python",
+      "company": "Azilen Technologies",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Python"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507898655"
+    },
+    {
+      "title": "LLM Full Stack Engineer (Python, 5-7 yrs)",
+      "company": "Archer",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Full Stack",
+        "Data & AI",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Python"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506765805"
+    },
+    {
+      "title": "Senior Software Engineer - Python",
+      "company": "Ericsson",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4492297111"
+    },
+    {
+      "title": "Delivery AI Software Engineer",
+      "company": "BCG X",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4475787757"
+    },
+    {
+      "title": "Software Engineer - ERP",
+      "company": "Cargill",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498767718"
+    },
+    {
+      "title": "Full Stack Engineer",
+      "company": "Design Tokri",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Full Stack",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506774958"
+    },
+    {
+      "title": "Senior Software Engineer - Fullstack",
+      "company": "PayPal",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Full Stack",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4492471654"
+    },
+    {
+      "title": "Software Engineer, Financial Operations Engineering",
+      "company": "Warner Music Group",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4501066886"
+    },
+    {
+      "title": "Junior Java Backend Developer",
+      "company": "Citi",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Backend",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499730054"
+    },
+    {
+      "title": "Java Full Stack Developer",
+      "company": "NonStop io Technologies",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505796692"
+    },
+    {
+      "title": "Java Developer",
+      "company": "Citi",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507129090"
+    },
+    {
+      "title": "Technical Specialist-App Development",
+      "company": "Birlasoft",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4492161052"
+    },
+    {
+      "title": "Java - Fullstack Developer",
+      "company": "Talentgigs",
+      "location": "Pune District, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506776187"
+    },
+    {
+      "title": "Staff Software Engineer",
+      "company": "Qualys",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4474978130"
+    },
+    {
+      "title": "Lead Software Engineer",
+      "company": "Qualys",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2027-01-01",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499703920"
     },
     {
       "title": "Python Fullstack Developer- PAN INDIA (0-2 Years)",
@@ -2581,6 +2802,32 @@
         "AWS / Docker"
       ],
       "url": "https://www.linkedin.com/jobs/view/4491143873"
+    },
+    {
+      "title": "Technical Lead – Python (Engineering Domain)",
+      "company": "Burns & McDonnell India",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499378385"
+    },
+    {
+      "title": "Delivery Project Lead",
+      "company": "Mphasis",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-31",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4491487899"
     },
     {
       "title": "Java Springboot Developer",
@@ -18151,20 +18398,6 @@
         "Django / FastAPI"
       ],
       "url": "https://www.linkedin.com/jobs/view/4404681316"
-    },
-    {
-      "title": "Senior Delivery AI Software Engineer",
-      "company": "BCG X",
-      "location": "Bengaluru, Karnataka",
-      "is_remote": false,
-      "source": "Linkedin",
-      "date_posted": "2026-12-20",
-      "tags": [
-        "Data & AI",
-        "Python",
-        "Django / FastAPI"
-      ],
-      "url": "https://www.linkedin.com/jobs/view/4470326632"
     },
     {
       "title": "Software Engineering - Senior Manager",
